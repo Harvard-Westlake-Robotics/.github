@@ -1,4 +1,4 @@
-<img width="2000" height="167" alt="headerstrip" src="https://github.com/user-attachments/assets/e5932e74-54d8-4ec1-ad7c-19294aceaf67" />
+<img width="2000" height="167" alt="headerstrip" src="assets/image.png" />
 
 <h1 align="center"><strong>Harvard-Westlake Robotics</strong></h1>
 
