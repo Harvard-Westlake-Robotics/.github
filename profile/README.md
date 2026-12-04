@@ -1,4 +1,4 @@
-<img width="2000" height="167" alt="headerstrip" src="assets/image.png" />
+<img width="2000" height="167" alt="headerstrip" src="../assets/image.png" />
 
 <h1 align="center"><strong>Harvard-Westlake Robotics</strong></h1>
 
